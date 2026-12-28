@@ -6,6 +6,7 @@ Open `index.html` in a browser to play. There is nothing to build.
 
 - `data.js`: towns, tracks and state outlines
 - `core.js`: the rules (people, fares, routes, prices, time away)
+- `paint.js`: repaints every drawing with palette-knife strokes, in the background
 - `draw.js`, `cars.js`, `view.js`: the art, the train, and the moving picture
 - `map.js`, `ui.js`: the map, menus, saving and sound
 
