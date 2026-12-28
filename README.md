@@ -1,6 +1,6 @@
 # Emberline
 
-A survival game for phones. Nine years into a nuclear winter, a steam train crosses the frozen world looking for the seven Dawn Towers that can bring back the sun.
+A survival game for phones, on a train that never stops. Nine years into a nuclear winter, a steam train crosses the frozen world looking for the seven Dawn Towers that can bring back the sun.
 
 Play it by opening `index.html`. There is nothing to install or build. It works without internet after the first visit, and progress is saved in the browser.
 

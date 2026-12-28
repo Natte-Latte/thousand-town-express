@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <title>Emberline</title>
-<meta name="claude:search" content="Emberline: a survival game about a steam train crossing a frozen world. Manage food, water and coal, raise children, salvage famous wrecks as wagons, and light seven Dawn Towers.">
+<meta name="claude:search" content="Emberline: a survival game about a steam train crossing a frozen world. Manage food, water and coal, raise children, hook famous wrecks onto the train, and light seven Dawn Towers.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="theme-color" content="#16233f">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <canvas id="c" aria-label="The train"></canvas>
 <div id="top"><div class="bars"><div class="res" id="r-food" data-i="food"><b></b><em></em><u><i></i></u></div><div class="res" id="r-water" data-i="water"><b></b><em></em><u><i></i></u></div><div class="res" id="r-coal" data-i="coal"><b></b><em></em><u><i></i></u></div></div>
 <div class="minis"><span data-i="scrap"><b id="r-scrap"></b></span><span data-i="gears"><b id="r-gears"></b></span><span data-i="meds"><b id="r-meds"></b></span><span data-i="people"><b id="r-people"></b></span><span data-i="mood"><b id="r-mood"></b></span></div><div id="where"></div><div id="trip" hidden><u><i></i></u><span></span></div></div>
 <div id="says" aria-live="polite"></div>
-<div id="bot"><button id="goal"><span id="goalT"></span></button><nav><button id="nCity" data-act="city">City</button><button data-act="map">Map</button><button data-act="crew">Crew</button><button data-act="build">Build</button><button data-act="more">More</button></nav></div>
+<div id="bot"><button id="tower" class="btn" data-act="light" hidden></button><button id="goal"><span id="goalT"></span></button><nav><button data-act="map">Map</button><button data-act="crew">Crew</button><button data-act="build">Build</button><button data-act="more">More</button></nav></div>
 <section id="sheet" hidden></section>
 <section id="map" hidden><canvas id="mapC" aria-label="World map"></canvas><div id="mapCard"></div></section>
-<section id="askBox" hidden><div id="ask" role="dialog" aria-modal="true"><canvas id="askPic"></canvas><div id="warm" hidden><u><i></i></u><span></span></div><div id="askT"></div><div id="askO"></div></div></section>
+<section id="askBox" hidden><div id="ask" role="dialog" aria-modal="true"><canvas id="askPic"></canvas><div id="askT"></div><div id="askO"></div></div></section>
 <div id="load">Emberline</div>
-<script src="land.js?v=4"></script><script src="world.js?v=4"></script><script src="core.js?v=4"></script><script src="art.js?v=4"></script><script src="view.js?v=4"></script><script src="ui.js?v=4"></script>
+<script src="land.js?v=5"></script><script src="world.js?v=5"></script><script src="core.js?v=5"></script><script src="art.js?v=5"></script><script src="view.js?v=5"></script><script src="ui.js?v=5"></script>
 </body>
 </html>
