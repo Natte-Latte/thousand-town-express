@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Thousand Town Express</title>
+<meta name="claude:search" content="An idle train game. One train rolls across a map of 1,000 real towns in the United States, picking people up and dropping them off for fares. Spend the money on decorated cars such as a diner, library, aquarium and disco, on faster engines and on decorations, then walk through the train as the conductor. A side-view train tycoon, painted like a thick palette-knife oil painting.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#1f3f7a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f9a'/%3E%3Crect x='6' y='8' width='20' height='14' rx='4' fill='%23cf4a1f'/%3E%3Crect x='9' y='11' width='6' height='5' rx='1' fill='%23fff'/%3E%3Crect x='17' y='11' width='6' height='5' rx='1' fill='%23fff'/%3E%3Ccircle cx='11' cy='24' r='3' fill='%23fff'/%3E%3Ccircle cx='21' cy='24' r='3' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Nunito+Sans:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<canvas id="c" aria-label="Your train crossing the country"></canvas>
+<header id="top"><div><b id="cash">$0</b><span id="rate"></span></div><div id="aboard"></div></header>
+<div id="notes" aria-live="polite"></div>
+<div id="say" hidden></div>
+<footer id="bar">
+  <button id="trip"><span id="where"></span><i><u id="prog"></u></i></button>
+  <nav><button data-open="shop">Shop<em id="dot" hidden></em></button><button data-open="map">Map</button><button id="walkBtn">Walk</button><button data-open="more">More</button></nav>
+</footer>
+<div id="walkbar" hidden><div id="carName"></div><nav><button id="prevCar" aria-label="Go toward the back">Back a car</button><button id="walkOut">Leave</button><button id="nextCar" aria-label="Go toward the engine">Up a car</button></nav></div>
+<section id="panel" hidden><header><h2 id="pTitle"></h2><button id="pClose">Close</button></header><div id="pBody"></div></section>
+<section id="mapbox" hidden><canvas id="m"></canvas><header><input id="find" type="search" placeholder="Find a town" autocomplete="off" aria-label="Find a town"><button id="mClose">Close</button></header><div id="found"></div><div id="card"></div></section>
+<section id="intro" hidden><h1>Thousand Town Express</h1><div><p>One train, 1,000 real towns. Pick people up, take them where they are going, and spend the fares on a better train.</p><button id="begin" class="buy">Start in a random town</button></div></section>
+<div id="tip" hidden><p id="tipText"></p><div><button id="tipSkip" class="plain">Skip</button><button id="tipNext">Next</button></div></div>
+<div id="load"><h1>Thousand Town Express</h1><p>Painting your train</p><i><u id="loadBar"></u></i></div>
+<div id="modal" hidden><div id="mBox"></div></div>
+<script src="data.js?v=3"></script><script src="core.js?v=3"></script><script src="draw.js?v=3"></script><script src="paint.js?v=3"></script><script src="cars.js?v=3"></script><script src="view.js?v=3"></script><script src="map.js?v=3"></script><script src="ui.js?v=3"></script>
+</body>
+</html>
